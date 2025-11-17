@@ -1,6 +1,9 @@
 # Ignore datasets
 data/images/
 data/labels/
+data/test/
+data/train/
+data/val/
 raw_dataset/
 runs/
 *.jpg

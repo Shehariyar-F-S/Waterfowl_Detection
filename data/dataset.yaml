@@ -1,6 +1,8 @@
-train: images/train
-val: images/val
-test: images/test
+path: data
+
+train: train/images
+val: val/images
+test: test/images
 
 nc: 1
-names: ['waterfowl']
+names: ["waterfowl"]

@@ -1,0 +1,24 @@
+# ============================================================
+# YOLOv8-Compatible Augmentations for Thermal Waterfowl Dataset
+# ============================================================
+
+# Disable color augmentations (not useful for thermal)
+hsv_h: 0.0
+hsv_s: 0.0
+hsv_v: 0.0
+
+# Geometry augmentations
+degrees: 5.0
+translate: 0.10
+scale: 0.50
+shear: 0.0
+perspective: 0.0
+
+# Flips
+flipud: 0.0
+fliplr: 0.5
+
+# Mix augmentations
+mosaic: 0.10
+mixup: 0.00
+copy_paste: 0.00
