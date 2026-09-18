@@ -1,6 +1,6 @@
 # 🦆 Thermal Waterfowl Detection using YOLOv8
 
-This project implements a **thermal image–based waterfowl detection model** using the **YOLOv8** architecture.  
+This project implements a **thermal image–based waterfowl detection model** using the **YOLOv8** architecture.   
 The goal is to accurately detect waterfowl in UAV-derived thermal imagery following best practices in dataset preparation, model training, and evaluation.
 
 ---
